@@ -1,7 +1,7 @@
 {
-    "sha256":  "abefe17a63f92a48be9ce979ff9152f56fa9862b111ff34a0f1f27ad56932282",
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v22/KidTracker-Kind.apk",
-    "versionCode":  22,
-    "versionName":  "0.2.21",
-    "notes":  "Verbindung zum Server klappt wieder, auch mit Jugendschutz-DNS."
+    "sha256":  "4cfd56443d7c59de0ea9afeb748cedab470ba4cf42a3bb0888bb81d02b24d293",
+    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v24/KidTracker-Kind.apk",
+    "versionCode":  24,
+    "versionName":  "0.2.23",
+    "notes":  "Neue KidTracker-Version."
 }
