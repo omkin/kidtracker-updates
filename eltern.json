@@ -1,7 +1,7 @@
 {
-    "sha256":  "8871f55a3696eef191e47b7f7a3297e9e8e757d7b427ac49328e8dc8cc1c9aec",
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v43/KidTracker-Eltern.apk",
-    "versionCode":  43,
-    "versionName":  "0.2.43",
+    "sha256":  "f7b6ea19d14a921f79283384b1fb81809d409d9d4c28c7d0b917340c08ce9c88",
+    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v44/KidTracker-Eltern.apk",
+    "versionCode":  44,
+    "versionName":  "0.2.44",
     "notes":  "Neue KidTracker-Version."
 }
