@@ -3,5 +3,5 @@
     "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v27/KidTracker-Kind.apk",
     "versionCode":  27,
     "versionName":  "0.2.26",
-    "notes":  "Neue KidTracker-Version."
+    "notes":  "Display an: gruener Balken und Tageslinie, einklappbare App-Listen."
 }
