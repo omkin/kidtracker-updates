@@ -1,7 +1,7 @@
 {
-    "sha256":  "1fa65ca86fc6b98f1ff189f01c2108e7b650b7dac271a554a3efc7705b6f34d3",
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v28/KidTracker-Kind.apk",
-    "versionCode":  28,
-    "versionName":  "0.2.27",
+    "sha256":  "c2d92b4d62e19dc10f02506e0e2ad50f55426b99645cce19df1305b7ea8b34c3",
+    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v29/KidTracker-Kind.apk",
+    "versionCode":  29,
+    "versionName":  "0.2.28",
     "notes":  "Neue KidTracker-Version."
 }
