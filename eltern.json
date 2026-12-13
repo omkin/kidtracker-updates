@@ -1,7 +1,7 @@
 {
-    "sha256":  "9f45fdf6c1377eca8b38143e55ac496ed30bbcf21a866030dc37ac21391e934e",
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v48/KidTracker-Eltern.apk",
-    "versionCode":  48,
-    "versionName":  "0.2.48",
-    "notes":  "Neue KidTracker-Version."
+  "versionCode": 49,
+  "versionName": "0.2.49",
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v49/KidTracker-Eltern.apk",
+  "notes": "Die Karte startet mit einer Deutschlandübersicht. Beim ersten Standort springt sie im Folgemodus sofort zum Kind.",
+  "sha256": "5f8cef9a8089431d073c10497c7889c26aca4b909dc2ab1eb3f00d04849a15b5"
 }
