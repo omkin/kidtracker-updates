@@ -1,7 +1,7 @@
 {
-    "sha256":  "25328f83a40fcfdf8d9a98012c7083911f0f10cae9105b7b491249d3c370b08a",
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v30/KidTracker-Kind.apk",
-    "versionCode":  30,
-    "versionName":  "0.2.29",
-    "notes":  "Neue KidTracker-Version."
+  "versionName": "0.2.30",
+  "versionCode": 31,
+  "sha256": "059520143ee271ea8e648d89424afbc3441c1dd691ac9b28a58189cf3646541f",
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v31/KidTracker-Kind.apk",
+  "notes": "Die Eltern-App zeigt vorhandene Wegabschnitte auch bei Messlücken. Gestrichelte Linien markieren unbekannte Strecken. Manuelle Updateprüfung unter Regeln und in der Familienübersicht. App-Anfragen enthalten Datum und Uhrzeit. Die Kinder-App übermittelt den Zeitpunkt der Anfrage und den Android-Displayverlauf für die Tagesanzeige."
 }
