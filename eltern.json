@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.2.49",
-  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v49/KidTracker-Eltern.apk",
-  "notes": "Die Karte startet mit einer Deutschlandübersicht. Beim ersten Standort springt sie im Folgemodus sofort zum Kind.",
-  "sha256": "5f8cef9a8089431d073c10497c7889c26aca4b909dc2ab1eb3f00d04849a15b5"
+  "versionName": "0.2.50",
+  "versionCode": 50,
+  "sha256": "a8efad5da7da4db56173a484bc95a35d5b984a283956c4553965fd054ca348ce",
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v50/KidTracker-Eltern.apk",
+  "notes": "Die Eltern-App zeigt vorhandene Wegabschnitte auch bei Messlücken. Gestrichelte Linien markieren unbekannte Strecken. Manuelle Updateprüfung unter Regeln und in der Familienübersicht. App-Anfragen enthalten Datum und Uhrzeit. Die Kinder-App übermittelt den Zeitpunkt der Anfrage und den Android-Displayverlauf für die Tagesanzeige."
 }
