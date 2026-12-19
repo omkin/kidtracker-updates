@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.30",
-  "versionCode": 31,
-  "sha256": "059520143ee271ea8e648d89424afbc3441c1dd691ac9b28a58189cf3646541f",
-  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v31/KidTracker-Kind.apk",
-  "notes": "Die Eltern-App zeigt vorhandene Wegabschnitte auch bei Messlücken. Gestrichelte Linien markieren unbekannte Strecken. Manuelle Updateprüfung unter Regeln und in der Familienübersicht. App-Anfragen enthalten Datum und Uhrzeit. Die Kinder-App übermittelt den Zeitpunkt der Anfrage und den Android-Displayverlauf für die Tagesanzeige."
+  "versionCode": 32,
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v32/KidTracker-Kind.apk",
+  "notes": "Ablehnen pausiert Anfragen für dieselbe App eine Stunde und mindestens bis zum Ende der laufenden Ruhezeit. Dauerhaft gesperrte Apps fragen nicht mehr an. Elternnachrichten wecken das Display nicht mehr aktiv auf. Unter Regeln lässt sich der Bildschirm einmalig sperren. Dafür muss die Kinder-App als Geräteadministrator aktiviert sein.",
+  "versionName": "0.2.31",
+  "sha256": "b1cf03b357e720e26c3dce022d82eb9b4a2732bc24dce546ae5d39a24e16370f"
 }
