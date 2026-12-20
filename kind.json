@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v32/KidTracker-Kind.apk",
-  "notes": "Ablehnen pausiert Anfragen für dieselbe App eine Stunde und mindestens bis zum Ende der laufenden Ruhezeit. Dauerhaft gesperrte Apps fragen nicht mehr an. Elternnachrichten wecken das Display nicht mehr aktiv auf. Unter Regeln lässt sich der Bildschirm einmalig sperren. Dafür muss die Kinder-App als Geräteadministrator aktiviert sein.",
-  "versionName": "0.2.31",
-  "sha256": "b1cf03b357e720e26c3dce022d82eb9b4a2732bc24dce546ae5d39a24e16370f"
+  "versionCode": 33,
+  "versionName": "0.2.32",
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v33/KidTracker-Kind.apk",
+  "notes": "Die Kinder-App prüft regelmäßig, ob der Standortdienst läuft, und versucht ihn bei Bedarf neu zu starten. Die Eltern-App kennzeichnet fehlenden Kontakt und veraltete Gerätewerte.",
+  "sha256": "6d7e76235707c964eca58f7a1132969720380cb2d5c0f192eb4742d7eccdee13"
 }
