@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.2.32",
-  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v33/KidTracker-Kind.apk",
-  "notes": "Die Kinder-App prüft regelmäßig, ob der Standortdienst läuft, und versucht ihn bei Bedarf neu zu starten. Die Eltern-App kennzeichnet fehlenden Kontakt und veraltete Gerätewerte.",
-  "sha256": "6d7e76235707c964eca58f7a1132969720380cb2d5c0f192eb4742d7eccdee13"
+  "notes": "Gerät und Verbindung zeigt installierte und verfügbare Kinder-App-Version, Standortdienst, letzte Übertragung und letzten Standort. Auch Nutzungsberichte zählen als Kontakt. Für die Versions- und Dienstmeldung bitte die Kinder-App aktualisieren.",
+  "versionCode": 34,
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v34/KidTracker-Kind.apk",
+  "versionName": "0.2.33",
+  "sha256": "7b350d6776db75863f0aa2eacfd189a45356a5b4af6a009bf675b4730c87ac1d"
 }
