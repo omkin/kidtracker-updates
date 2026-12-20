@@ -1,7 +1,7 @@
 {
-  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v52/KidTracker-Eltern.apk",
-  "versionCode": 52,
-  "versionName": "0.2.52",
-  "sha256": "79ec10541af3a58e6e6d6ddf376f9cb4ba5a526ebc21d0b3e8d1109ab5028d68",
-  "notes": "Unter Regeln kannst du App-Sperren, Zeitlimits, immer erlaubte Apps, gesperrte Webseiten und die Ruhezeit von einem anderen Gerät im gleichen Konto übernehmen. Die Vorschau zeigt die Änderungen vor der Bestätigung. Zusätzliche App-Regeln und Webseiten auf dem Zielgerät bleiben erhalten."
+  "versionCode": 53,
+  "versionName": "0.2.53",
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-eltern-v53/KidTracker-Eltern.apk",
+  "notes": "Die Kinder-App prüft regelmäßig, ob der Standortdienst läuft, und versucht ihn bei Bedarf neu zu starten. Die Eltern-App kennzeichnet fehlenden Kontakt und veraltete Gerätewerte.",
+  "sha256": "81f9f78463975dabb3e05874877819f69480b1a4b9a0ff041bbdbc5948c1cd4d"
 }
