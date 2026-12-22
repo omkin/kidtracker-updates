@@ -1,7 +1,7 @@
 {
-  "notes": "Gerät und Verbindung zeigt installierte und verfügbare Kinder-App-Version, Standortdienst, letzte Übertragung und letzten Standort. Auch Nutzungsberichte zählen als Kontakt. Für die Versions- und Dienstmeldung bitte die Kinder-App aktualisieren.",
-  "versionCode": 34,
-  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v34/KidTracker-Kind.apk",
-  "versionName": "0.2.33",
-  "sha256": "7b350d6776db75863f0aa2eacfd189a45356a5b4af6a009bf675b4730c87ac1d"
+  "versionCode": 35,
+  "apk": "https://github.com/omkin/App-Releases/releases/download/kidtracker-kind-v35/KidTracker-Kind.apk",
+  "versionName": "0.2.34",
+  "sha256": "7c3418c359a9fcc334b5987d56800f7cd1695a387602cd91067f4d54531eeded",
+  "notes": "KidTracker warnt kurz vor Ende des Tageslimits und zeigt beim Ablauf, wie viel Zeit morgen wieder zur Verfügung steht. Die Warnung berücksichtigt kurze Limits und zusätzliche Freigaben."
 }
